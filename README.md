@@ -9,7 +9,7 @@
 ![Google Generative AI](https://img.shields.io/badge/Google%20Generative%20AI-Gemini-yellow?style=for-the-badge)
 ![Status](https://img.shields.io/badge/Status-Active-brightgreen?style=for-the-badge)
 
-**🤖 AI-Powered Multi-Language Learning Platform**  
+🤖 AI-Powered Multi-Language Learning Platform  
 Transform PDFs and Videos into interactive learning experiences with intelligent Q&A and automatic note generation.
 
 [Features](#-key-features) • [Setup](#-installation--setup) • [Usage](#-api-docs--usage) • [Contributing](#-contributing)
@@ -20,63 +20,63 @@ Transform PDFs and Videos into interactive learning experiences with intelligent
 
 ## ✨ Overview
 
-**Advance Learning App** is a cutting-edge AI/ML-powered full-stack web application designed to revolutionize how students and professionals learn from digital content. Upload any PDF or video, and let the intelligent system analyze, explain, and generate comprehensive notes—all in multiple languages.
+Advance Learning App is a cutting-edge AI/ML-powered full-stack web application designed to revolutionize how students and professionals learn from digital content. Upload any PDF or video, and let the intelligent system analyze, explain, and generate comprehensive notes—all in multiple languages.
 
 ### 🎯 Perfect For:
-- 📖 **Students** - Transform lectures into study materials instantly
-- 👨‍🏫 **Educators** - Create supplementary learning resources
-- 💼 **Professionals** - Extract key insights from technical documentation
-- 🌍 **Global Learners** - Access content in your preferred language
+- 📖 Students - Transform lectures into study materials instantly
+- 👨‍🏫 Educators - Create supplementary learning resources
+- 💼 Professionals - Extract key insights from technical documentation
+- 🌍 Global Learners - Access content in your preferred language
 
 ### 💡 Why Choose This?
-✅ **AI-Driven Analysis** - Powered by Google's Gemini AI and LangChain  
-✅ **Multi-Modal Support** - Process both PDFs and videos seamlessly  
-✅ **Intelligent Q&A** - Ask natural language questions and get precise answers  
-✅ **Auto Note Generation** - Generate structured notes with diagrams and examples  
-✅ **Multi-Language Support** - Answer questions in Hindi, English, Hinglish & more  
-✅ **User-Friendly Interface** - Built with Streamlit for intuitive interaction  
+✅ AI-Driven Analysis - Powered by Google's Gemini AI and LangChain  
+✅ Multi-Modal Support - Process both PDFs and videos seamlessly  
+✅ Intelligent Q&A - Ask natural language questions and get precise answers  
+✅ Auto Note Generation - Generate structured notes with diagrams and examples  
+✅ Multi-Language Support - Answer questions in Hindi, English, Hinglish & more  
+✅ User-Friendly Interface - Built with Streamlit for intuitive interaction  
 
 ---
 
 ## 🚀 Key Features
 
 ### 📄 PDF Upload & AI Understanding
-- **Smart PDF Processing**: Upload PDFs and instantly index content with semantic embeddings
-- **RAG Architecture**: Uses Retrieval-Augmented Generation for accurate context-aware answers
-- **Vector Database**: Chroma DB for persistent, scalable document storage
-- **Batch Processing**: Efficiently handles large PDFs with intelligent chunking
+- Smart PDF Processing: Upload PDFs and instantly index content with semantic embeddings
+- RAG Architecture: Uses Retrieval-Augmented Generation for accurate context-aware answers
+- Vector Database: Chroma DB for persistent, scalable document storage
+- Batch Processing: Efficiently handles large PDFs with intelligent chunking
 
 ### 🎬 Video Upload & AI Understanding
-- **Audio Transcription**: Automatically extracts and transcribes video audio using OpenAI Whisper
-- **Keyframe Extraction**: Intelligently identifies key visual moments using OpenCV
-- **Multimodal Analysis**: Combines visual and audio information for comprehensive understanding
-- **Structured Insights**: Processes multiple images and transcripts simultaneously
+- Audio Transcription: Automatically extracts and transcribes video audio using OpenAI Whisper
+- Keyframe Extraction: Intelligently identifies key visual moments using OpenCV
+- Multimodal Analysis: Combines visual and audio information for comprehensive understanding
+- Structured Insights: Processes multiple images and transcripts simultaneously
 
 ### 🗣️ Multi-Language Question Answering
-- **Language Flexibility**: Ask questions and receive answers in English or Hinglish
-- **Contextual Responses**: Maintains conversation history for coherent discussions
-- **Dual Explanations**: Provides both English and Hinglish explanations with examples
-- **ASCII Art Support**: Includes ASCII diagrams and visual representations for better understanding
+- Language Flexibility: Ask questions and receive answers in English or Hinglish
+- Contextual Responses: Maintains conversation history for coherent discussions
+- Dual Explanations: Provides both English and Hinglish explanations with examples
+- ASCII Art Support: Includes ASCII diagrams and visual representations for better understanding
 
 ### 📝 Auto Notes Generation
-- **Intelligent Summarization**: Automatically generates structured, comprehensive notes
-- **Format Support**: Includes key points, diagrams, formulas, and real-world examples
-- **Hinglish Explanations**: Deep explanations in accessible Hinglish language
-- **Downloadable Format**: Export notes as text files for offline access
+- Intelligent Summarization: Automatically generates structured, comprehensive notes
+- Format Support: Includes key points, diagrams, formulas, and real-world examples
+- Hinglish Explanations: Deep explanations in accessible Hinglish language
+- Downloadable Format: Export notes as text files for offline access
 
 ### 🌐 Web Interface
-- **Intuitive Dashboard**: Beautiful, responsive Streamlit interface
-- **Dual-Mode Operation**: Seamlessly switch between PDF and Video modes
-- **Chat History**: Persistent conversation tracking throughout sessions
-- **Real-Time Processing**: Instant feedback and responses
-- **Download Options**: Export notes and maintain local copies
+- Intuitive Dashboard: Beautiful, responsive Streamlit interface
+- Dual-Mode Operation: Seamlessly switch between PDF and Video modes
+- Chat History: Persistent conversation tracking throughout sessions
+- Real-Time Processing: Instant feedback and responses
+- Download Options: Export notes and maintain local copies
 
 ### ⚡ Advanced Features
-- **Persistent Storage**: Chroma vector database for maintaining embeddings across sessions
-- **HuggingFace Embeddings**: State-of-the-art sentence transformers for semantic understanding
-- **Session Management**: Streamlit session state for smooth multi-modal workflows
-- **Error Handling**: Robust error management for large files
-- **Optimized Performance**: Batch processing for efficient resource utilization
+- Persistent Storage: Chroma vector database for maintaining embeddings across sessions
+- HuggingFace Embeddings: State-of-the-art sentence transformers for semantic understanding
+- Session Management: Streamlit session state for smooth multi-modal workflows
+- Error Handling: Robust error management for large files
+- Optimized Performance: Batch processing for efficient resource utilization
 
 ---
 
@@ -84,18 +84,18 @@ Transform PDFs and Videos into interactive learning experiences with intelligent
 
 | Category | Technologies |
 |----------|---------------|
-| **Frontend** | Streamlit 1.50.0, Altair 5.5.0 |
-| **Backend** | Python 3.9+, FastAPI/Uvicorn |
-| **LLM & NLP** | Google Generative AI (Gemini 2.5), LangChain 1.0, Transformers 4.57 |
-| **Embeddings** | HuggingFace Embeddings, Sentence-Transformers 5.1.1 |
-| **Vector Database** | Chroma DB 1.2.1 |
-| **Document Processing** | PyPDF 6.1.2, LangChain Text Splitters |
-| **Audio Processing** | OpenAI Whisper 20250625, MoviePy 2.2.1 |
-| **Video Processing** | OpenCV 4.12.0, ImageIO 2.37.0 |
-| **API & HTTP** | OpenAI SDK 2.6.0, Requests 2.32.5, HTTPX 0.28.1 |
-| **Data & ML** | NumPy 2.2.0, Pandas 2.3.3, Scikit-Learn 1.7.2, PyTorch 2.9.0 |
-| **Storage & Serialization** | SQLAlchemy 2.0.44, Pydantic 2.12.3 |
-| **Utilities** | Python-dotenv 1.1.1, Tenacity 9.1.2, Tqdm 4.67.1 |
+| Frontend | Streamlit 1.50.0, Altair 5.5.0 |
+| Backend | Python 3.9+, FastAPI/Uvicorn |
+| LLM & NLP | Google Generative AI (Gemini 2.5), LangChain 1.0, Transformers 4.57 |
+| Embeddings | HuggingFace Embeddings, Sentence-Transformers 5.1.1 |
+| Vector Database | Chroma DB 1.2.1 |
+| Document Processing | PyPDF 6.1.2, LangChain Text Splitters |
+| Audio Processing | OpenAI Whisper 20250625, MoviePy 2.2.1 |
+| Video Processing | OpenCV 4.12.0, ImageIO 2.37.0 |
+| API & HTTP | OpenAI SDK 2.6.0, Requests 2.32.5, HTTPX 0.28.1 |
+| Data & ML | NumPy 2.2.0, Pandas 2.3.3, Scikit-Learn 1.7.2, PyTorch 2.9.0 |
+| Storage & Serialization | SQLAlchemy 2.0.44, Pydantic 2.12.3 |
+| Utilities | Python-dotenv 1.1.1, Tenacity 9.1.2, Tqdm 4.67.1 |
 
 ---
 
@@ -154,11 +154,11 @@ Advance_Learning_App_pdf_and_video/
 
 ### Prerequisites
 
-- **Python 3.9 or higher** - [Download](https://www.python.org/downloads/)
-- **pip** - Python package manager (included with Python)
-- **Git** - [Download](https://git-scm.com/downloads)
-- **Google Generative AI API Key** - [Get Free API Key](https://aistudio.google.com/apikey)
-- **FFmpeg** (for video processing) - [Installation Guide](https://ffmpeg.org/download.html)
+- Python 3.9 or higher - [Download](https://www.python.org/downloads/)
+- pip - Python package manager (included with Python)
+- Git - [Download](https://git-scm.com/downloads)
+- Google Generative AI API Key - [Get Free API Key](https://aistudio.google.com/apikey)
+- FFmpeg (for video processing) - [Installation Guide](https://ffmpeg.org/download.html)
 
 ### Step-by-Step Installation
 
@@ -187,7 +187,7 @@ source venv/bin/activate
 pip install -r requirements.txt
 ```
 
-> **Note**: Installation may take 5-10 minutes due to the large number of dependencies. Ensure you have a stable internet connection.
+> Note: Installation may take 5-10 minutes due to the large number of dependencies. Ensure you have a stable internet connection.
 
 #### 4️⃣ Setup Environment Variables
 
@@ -205,14 +205,14 @@ Add your Google Generative AI API key:
 GOOGLE_API_KEY=your_api_key_here
 ```
 
-**How to get your API key:**
+How to get your API key:
 1. Visit [Google AI Studio](https://aistudio.google.com/apikey)
 2. Click "Create API Key"
 3. Copy your API key and paste it in `.env`
 
 #### 5️⃣ Run the Application
 
-**Using Streamlit (Recommended):**
+Using Streamlit (Recommended):
 
 ```bash
 streamlit run app.py
@@ -220,7 +220,7 @@ streamlit run app.py
 
 Your app will open at `http://localhost:8501`
 
-**Alternative with apps.py:**
+Alternative with apps.py:
 
 ```bash
 streamlit run apps.py
@@ -241,50 +241,50 @@ python -c "import streamlit; import langchain; import whisper; print('✅ All de
 
 ### 🖥️ Web Application Usage
 
-#### **Mode 1: Chat with PDF**
+#### Mode 1: Chat with PDF
 
-1. **Home Screen**
+1. Home Screen
    - Select "Chat with PDF" option
    - Upload your PDF file (supports any PDF up to 500MB)
 
-2. **Processing**
+2. Processing
    - System processes PDF and creates embeddings
    - Vector database is initialized
 
-3. **Chat Interface**
+3. Chat Interface
    - Enter your question about the PDF content
    - Receive instant answers with context
    - View bilingual explanations (English + Hinglish)
    - Access chat history throughout the session
 
-4. **Available Actions**
+4. Available Actions
    - 💬 Send - Submit your question
    - 🗑️ Clear Chat - Reset conversation history
    - 🏠 Go Home - Return to mode selection
 
-#### **Mode 2: Chat with Video**
+#### Mode 2: Chat with Video
 
-1. **Home Screen**
+1. Home Screen
    - Select "Chat with Video" option
    - Upload your MP4 video file
 
-2. **Automatic Processing**
+2. Automatic Processing
    - Extracts audio from video
    - Transcribes audio with timestamps
    - Extracts key visual frames
    - Generates comprehensive notes using Gemini AI
 
-3. **Dual Interface**
-   - **Left Panel**: View and edit auto-generated notes
-   - **Right Panel**: Ask questions about the video content
+3. Dual Interface
+   - Left Panel: View and edit auto-generated notes
+   - Right Panel: Ask questions about the video content
 
-4. **Export Notes**
+4. Export Notes
    - Download button for offline access
    - Notes saved as text file
 
 ### 🔧 Core API Functions
 
-#### **RAG Chatbot (PDF Mode)**
+#### RAG Chatbot (PDF Mode)
 
 ```python
 from RAG_chatbot import load, similarity_search, query_llm
@@ -300,7 +300,7 @@ answer = query_llm(relevant_texts, "Your question here", llm)
 print(answer)
 ```
 
-**Function Signatures:**
+Function Signatures:
 
 ```python
 def load(file_path: str) -> tuple:
@@ -341,7 +341,7 @@ def query_llm(texts: list, query: str, llm) -> str:
     """
 ```
 
-#### **Video Processing (Video Mode)**
+#### Video Processing (Video Mode)
 
 ```python
 import chat_with_video as cwv
@@ -362,7 +362,7 @@ notes = cwv.call_gemini_multimodal("output_dir", transcript_text)
 clean_notes = cwv.clean_text(notes)
 ```
 
-#### **Video Q&A**
+#### Video Q&A
 
 ```python
 import video_chatbot as vc
@@ -436,16 +436,16 @@ print(clean_notes)
 
 | Language | Code | Support Level |
 |----------|------|----------------|
-| **English** | `en` | ✅ Full Support |
-| **Hindi** | `hi` | ✅ Full Support (via Hinglish) |
-| **Hinglish** | `hi-en` | ✅ Full Support (Mixed English-Hindi) |
+| English | `en` | ✅ Full Support |
+| Hindi | `hi` | ✅ Full Support (via Hinglish) |
+| Hinglish | `hi-en` | ✅ Full Support (Mixed English-Hindi) |
 
 ### How Multi-Language Works
 
-The application provides **automatic bilingual responses**:
+The application provides automatic bilingual responses:
 
-1. **Primary Response**: Answer in English with clear explanations
-2. **Secondary Response**: "Hinglish Explanation" section in mixed Hindi-English
+1. Primary Response: Answer in English with clear explanations
+2. Secondary Response: "Hinglish Explanation" section in mixed Hindi-English
    - Uses Hindi for concepts and definitions
    - Uses English for technical terms
    - Includes real-world examples in Indian context
@@ -469,8 +469,8 @@ jo light absorb karta hai. Isse plant ko energy milti hai.
 ### Extending Language Support
 
 To add more languages, modify the system prompt in:
-- **`RAG_chatbot.py`** (line 51-60)
-- **`video_chatbot.py`** (line 17-26)
+- `RAG_chatbot.py` (line 51-60)
+- `video_chatbot.py` (line 17-26)
 
 ---
 
@@ -478,7 +478,7 @@ To add more languages, modify the system prompt in:
 
 ### Dashboard & Interfaces
 
-**Home Page - Mode Selection**
+Home Page - Mode Selection
 ```
 [Dashboard Screenshot Placeholder]
 📚 Multi-Modal Chat Bot
@@ -486,7 +486,7 @@ To add more languages, modify the system prompt in:
 └── Chat with Video
 ```
 
-**PDF Chat Interface**
+PDF Chat Interface
 ```
 [PDF Chat Screenshot Placeholder]
 💬 PDF Chat Bot
@@ -496,7 +496,7 @@ To add more languages, modify the system prompt in:
 └── [Clear Chat] [Go Home]
 ```
 
-**Video Chat Interface**
+Video Chat Interface
 ```
 [Video Chat Screenshot Placeholder]
 🎥 Video Chat Bot with Notes
@@ -574,7 +574,7 @@ Found a bug? Have a suggestion?
 
 ## 📄 License
 
-This project is licensed under the **MIT License** - see details below.
+This project is licensed under the MIT License - see details below.
 
 ```
 MIT License
@@ -600,28 +600,28 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-**License Summary**: You are free to use, modify, and distribute this software for personal and commercial purposes with proper attribution.
+License Summary: You are free to use, modify, and distribute this software for personal and commercial purposes with proper attribution.
 
 ---
 
 ## 👨‍💻 Author
 
-**Created by**: [hackwhalla](https://github.com/hackwhalla)
+Created by: Adarsh Goyal
 
 ### Get in Touch
 
-- 🐙 **GitHub**: [@hackwhalla](https://github.com/hackwhalla)
-- 📧 **Email**: [Add your email]
-- 💼 **LinkedIn**: [Add LinkedIn profile]
-- 🌐 **Website**: [Add personal website]
+- 🐙 GitHub: [@hackwhalla](https://github.com/hackwhalla)
+- 📧 Email: [Add your email]
+- 💼 LinkedIn: [Add LinkedIn profile]
+- 🌐 Website: [Add personal website]
 
 ### Show Your Support
 
 If you found this project helpful:
-- ⭐ **Star** this repository
-- 🍴 **Fork** for your own use
-- 📢 **Share** with your network
-- 🐛 **Report issues** to improve it
+- ⭐ Star this repository
+- 🍴 Fork for your own use
+- 📢 Share with your network
+- 🐛 Report issues to improve it
 
 ---
 
@@ -658,7 +658,7 @@ If you found this project helpful:
 
 ### ⭐ If you found this project helpful, please consider giving it a star!
 
-**Made with ❤️ by the Community**
+Made with ❤️ by the Community
 
 [⬆ Back to Top](#-advance-learning-app---pdf--video-ai-assistant)
 
